@@ -297,3 +297,7 @@ cada etapa em ms (gás, velocidade, luz, raymarch, pós).
 - Fedkiw et al. 2001 (confinamento de vorticidade); Selle et al. 2008
   (MacCormack); Feldman & O'Brien 2003 (expansão do gás)
 - NVIDIA FlameWorks; "Ignis Divinus" (CS184): LUT de corpo negro
+
+## Licença
+
+MIT, veja o [`LICENSE`](LICENSE). Pode usar, alterar e redistribuir à vontade, mantendo o aviso de copyright.
