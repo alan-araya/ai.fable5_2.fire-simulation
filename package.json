@@ -8,8 +8,8 @@
     "preview": "vite preview --port 5199"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Alan Araya",
+  "license": "MIT",
   "dependencies": {
     "three": "^0.187.0"
   },

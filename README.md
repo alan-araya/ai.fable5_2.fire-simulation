@@ -296,3 +296,7 @@ average time of each stage in ms (gas, velocity, light, raymarch, post).
 - Fedkiw et al. 2001 (vorticity confinement); Selle et al. 2008 (MacCormack);
   Feldman & O'Brien 2003 (gas expansion)
 - NVIDIA FlameWorks; "Ignis Divinus" (CS184): black-body LUT
+
+## License
+
+MIT, see [`LICENSE`](LICENSE). Use, change and redistribute freely, keeping the copyright notice.
